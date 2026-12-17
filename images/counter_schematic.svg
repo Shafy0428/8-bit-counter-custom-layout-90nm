@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img"><title>counter1 schematic: 8-bit ripple down counter</title><desc>Eight flip-flops in a chain. Each D input is tied to its own Q-bar, and each Q-bar drives the clock of the next stage.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#75605F"/></marker></defs>
+<rect x="1" y="1" width="998" height="468" rx="16" fill="#FBF5EC" stroke="#E3D3C4" stroke-width="2"/>
+<text x="500.0" y="40" font-size="20" fill="#2A1A1D" font-weight="700" text-anchor="middle" >counter1 — 8-bit asynchronous (ripple) down counter</text>
+<text x="500.0" y="63" font-size="13" fill="#75605F" font-weight="400" text-anchor="middle" >8 × dff1 · D = Q′ on every stage, so each flip-flop toggles · Q′ clocks the next stage</text>
+<rect x="92.00" y="130.00" width="96.00" height="92.00" rx="6" fill="#FFFDF9" stroke="#9F1239" stroke-width="1.8" />
+<text x="140.0" y="238" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >FF0</text>
+<path d="M93,149 L104,156 L93,163" fill="none" stroke="#9F1239" stroke-width="1.6"/>
+<circle cx="87" cy="156" r="4.5" fill="#FBF5EC" stroke="#9F1239" stroke-width="1.6"/>
+<text x="109" y="160.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >clk</text>
+<text x="101" y="200.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >D</text>
+<text x="179" y="160.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="end" >Q</text>
+<text x="179" y="200.5" font-size="12" fill="#9F1239" font-weight="700" text-anchor="end" >Q′</text>
+<polyline points="188,156 202,156 202,108" fill="none" stroke="#2A1A1D" stroke-width="1.6" stroke-linejoin="round" />
+<rect x="191.00" y="87.00" width="22.00" height="20.00" rx="4" fill="#9F1239" stroke="none" stroke-width="1" />
+<text x="202" y="101.5" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" >q0</text>
+<polyline points="188,196 218,196 218,248 76,248 76,196 92,196" fill="none" stroke="#9F1239" stroke-width="1.6" stroke-linejoin="round" />
+<polyline points="218,196 234,196 234,156 304,156" fill="none" stroke="#B45309" stroke-width="1.9" stroke-linejoin="round" />
+<circle cx="218" cy="196" r="3" fill="#9F1239" stroke="none" stroke-width="1.5"/>
+<rect x="314.00" y="130.00" width="96.00" height="92.00" rx="6" fill="#FFFDF9" stroke="#9F1239" stroke-width="1.8" />
+<text x="362.0" y="238" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >FF1</text>
+<path d="M315,149 L326,156 L315,163" fill="none" stroke="#9F1239" stroke-width="1.6"/>
+<circle cx="309" cy="156" r="4.5" fill="#FBF5EC" stroke="#9F1239" stroke-width="1.6"/>
+<text x="331" y="160.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >clk</text>
+<text x="323" y="200.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >D</text>
+<text x="401" y="160.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="end" >Q</text>
+<text x="401" y="200.5" font-size="12" fill="#9F1239" font-weight="700" text-anchor="end" >Q′</text>
+<polyline points="410,156 424,156 424,108" fill="none" stroke="#2A1A1D" stroke-width="1.6" stroke-linejoin="round" />
+<rect x="413.00" y="87.00" width="22.00" height="20.00" rx="4" fill="#9F1239" stroke="none" stroke-width="1" />
+<text x="424" y="101.5" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" >q1</text>
+<polyline points="410,196 440,196 440,248 298,248 298,196 314,196" fill="none" stroke="#9F1239" stroke-width="1.6" stroke-linejoin="round" />
+<polyline points="440,196 456,196 456,156 526,156" fill="none" stroke="#B45309" stroke-width="1.9" stroke-linejoin="round" />
+<circle cx="440" cy="196" r="3" fill="#9F1239" stroke="none" stroke-width="1.5"/>
+<rect x="536.00" y="130.00" width="96.00" height="92.00" rx="6" fill="#FFFDF9" stroke="#9F1239" stroke-width="1.8" />
+<text x="584.0" y="238" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >FF2</text>
+<path d="M537,149 L548,156 L537,163" fill="none" stroke="#9F1239" stroke-width="1.6"/>
+<circle cx="531" cy="156" r="4.5" fill="#FBF5EC" stroke="#9F1239" stroke-width="1.6"/>
+<text x="553" y="160.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >clk</text>
+<text x="545" y="200.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >D</text>
+<text x="623" y="160.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="end" >Q</text>
+<text x="623" y="200.5" font-size="12" fill="#9F1239" font-weight="700" text-anchor="end" >Q′</text>
+<polyline points="632,156 646,156 646,108" fill="none" stroke="#2A1A1D" stroke-width="1.6" stroke-linejoin="round" />
+<rect x="635.00" y="87.00" width="22.00" height="20.00" rx="4" fill="#9F1239" stroke="none" stroke-width="1" />
+<text x="646" y="101.5" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" >q2</text>
+<polyline points="632,196 662,196 662,248 520,248 520,196 536,196" fill="none" stroke="#9F1239" stroke-width="1.6" stroke-linejoin="round" />
+<polyline points="662,196 678,196 678,156 748,156" fill="none" stroke="#B45309" stroke-width="1.9" stroke-linejoin="round" />
+<circle cx="662" cy="196" r="3" fill="#9F1239" stroke="none" stroke-width="1.5"/>
+<rect x="758.00" y="130.00" width="96.00" height="92.00" rx="6" fill="#FFFDF9" stroke="#9F1239" stroke-width="1.8" />
+<text x="806.0" y="238" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >FF3</text>
+<path d="M759,149 L770,156 L759,163" fill="none" stroke="#9F1239" stroke-width="1.6"/>
+<circle cx="753" cy="156" r="4.5" fill="#FBF5EC" stroke="#9F1239" stroke-width="1.6"/>
+<text x="775" y="160.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >clk</text>
+<text x="767" y="200.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >D</text>
+<text x="845" y="160.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="end" >Q</text>
+<text x="845" y="200.5" font-size="12" fill="#9F1239" font-weight="700" text-anchor="end" >Q′</text>
+<polyline points="854,156 868,156 868,108" fill="none" stroke="#2A1A1D" stroke-width="1.6" stroke-linejoin="round" />
+<rect x="857.00" y="87.00" width="22.00" height="20.00" rx="4" fill="#9F1239" stroke="none" stroke-width="1" />
+<text x="868" y="101.5" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" >q3</text>
+<polyline points="854,196 884,196 884,248 742,248 742,196 758,196" fill="none" stroke="#9F1239" stroke-width="1.6" stroke-linejoin="round" />
+<polyline points="884,196 900,196 900,264 44,264 44,336 82,336" fill="none" stroke="#B45309" stroke-width="1.9" stroke-linejoin="round" />
+<circle cx="884" cy="196" r="3" fill="#9F1239" stroke="none" stroke-width="1.5"/>
+<rect x="92.00" y="310.00" width="96.00" height="92.00" rx="6" fill="#FFFDF9" stroke="#9F1239" stroke-width="1.8" />
+<text x="140.0" y="418" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >FF4</text>
+<path d="M93,329 L104,336 L93,343" fill="none" stroke="#9F1239" stroke-width="1.6"/>
+<circle cx="87" cy="336" r="4.5" fill="#FBF5EC" stroke="#9F1239" stroke-width="1.6"/>
+<text x="109" y="340.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >clk</text>
+<text x="101" y="380.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >D</text>
+<text x="179" y="340.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="end" >Q</text>
+<text x="179" y="380.5" font-size="12" fill="#9F1239" font-weight="700" text-anchor="end" >Q′</text>
+<polyline points="188,336 202,336 202,288" fill="none" stroke="#2A1A1D" stroke-width="1.6" stroke-linejoin="round" />
+<rect x="191.00" y="267.00" width="22.00" height="20.00" rx="4" fill="#9F1239" stroke="none" stroke-width="1" />
+<text x="202" y="281.5" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" >q4</text>
+<polyline points="188,376 218,376 218,428 76,428 76,376 92,376" fill="none" stroke="#9F1239" stroke-width="1.6" stroke-linejoin="round" />
+<polyline points="218,376 234,376 234,336 304,336" fill="none" stroke="#B45309" stroke-width="1.9" stroke-linejoin="round" />
+<circle cx="218" cy="376" r="3" fill="#9F1239" stroke="none" stroke-width="1.5"/>
+<rect x="314.00" y="310.00" width="96.00" height="92.00" rx="6" fill="#FFFDF9" stroke="#9F1239" stroke-width="1.8" />
+<text x="362.0" y="418" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >FF5</text>
+<path d="M315,329 L326,336 L315,343" fill="none" stroke="#9F1239" stroke-width="1.6"/>
+<circle cx="309" cy="336" r="4.5" fill="#FBF5EC" stroke="#9F1239" stroke-width="1.6"/>
+<text x="331" y="340.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >clk</text>
+<text x="323" y="380.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >D</text>
+<text x="401" y="340.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="end" >Q</text>
+<text x="401" y="380.5" font-size="12" fill="#9F1239" font-weight="700" text-anchor="end" >Q′</text>
+<polyline points="410,336 424,336 424,288" fill="none" stroke="#2A1A1D" stroke-width="1.6" stroke-linejoin="round" />
+<rect x="413.00" y="267.00" width="22.00" height="20.00" rx="4" fill="#9F1239" stroke="none" stroke-width="1" />
+<text x="424" y="281.5" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" >q5</text>
+<polyline points="410,376 440,376 440,428 298,428 298,376 314,376" fill="none" stroke="#9F1239" stroke-width="1.6" stroke-linejoin="round" />
+<polyline points="440,376 456,376 456,336 526,336" fill="none" stroke="#B45309" stroke-width="1.9" stroke-linejoin="round" />
+<circle cx="440" cy="376" r="3" fill="#9F1239" stroke="none" stroke-width="1.5"/>
+<rect x="536.00" y="310.00" width="96.00" height="92.00" rx="6" fill="#FFFDF9" stroke="#9F1239" stroke-width="1.8" />
+<text x="584.0" y="418" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >FF6</text>
+<path d="M537,329 L548,336 L537,343" fill="none" stroke="#9F1239" stroke-width="1.6"/>
+<circle cx="531" cy="336" r="4.5" fill="#FBF5EC" stroke="#9F1239" stroke-width="1.6"/>
+<text x="553" y="340.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >clk</text>
+<text x="545" y="380.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >D</text>
+<text x="623" y="340.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="end" >Q</text>
+<text x="623" y="380.5" font-size="12" fill="#9F1239" font-weight="700" text-anchor="end" >Q′</text>
+<polyline points="632,336 646,336 646,288" fill="none" stroke="#2A1A1D" stroke-width="1.6" stroke-linejoin="round" />
+<rect x="635.00" y="267.00" width="22.00" height="20.00" rx="4" fill="#9F1239" stroke="none" stroke-width="1" />
+<text x="646" y="281.5" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" >q6</text>
+<polyline points="632,376 662,376 662,428 520,428 520,376 536,376" fill="none" stroke="#9F1239" stroke-width="1.6" stroke-linejoin="round" />
+<polyline points="662,376 678,376 678,336 748,336" fill="none" stroke="#B45309" stroke-width="1.9" stroke-linejoin="round" />
+<circle cx="662" cy="376" r="3" fill="#9F1239" stroke="none" stroke-width="1.5"/>
+<rect x="758.00" y="310.00" width="96.00" height="92.00" rx="6" fill="#FFFDF9" stroke="#9F1239" stroke-width="1.8" />
+<text x="806.0" y="418" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >FF7</text>
+<path d="M759,329 L770,336 L759,343" fill="none" stroke="#9F1239" stroke-width="1.6"/>
+<circle cx="753" cy="336" r="4.5" fill="#FBF5EC" stroke="#9F1239" stroke-width="1.6"/>
+<text x="775" y="340.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >clk</text>
+<text x="767" y="380.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="start" >D</text>
+<text x="845" y="340.5" font-size="12" fill="#2A1A1D" font-weight="400" text-anchor="end" >Q</text>
+<text x="845" y="380.5" font-size="12" fill="#9F1239" font-weight="700" text-anchor="end" >Q′</text>
+<polyline points="854,336 868,336 868,288" fill="none" stroke="#2A1A1D" stroke-width="1.6" stroke-linejoin="round" />
+<rect x="857.00" y="267.00" width="22.00" height="20.00" rx="4" fill="#9F1239" stroke="none" stroke-width="1" />
+<text x="868" y="281.5" font-size="11.5" fill="#fff" font-weight="700" text-anchor="middle" >q7</text>
+<polyline points="854,376 884,376 884,428 742,428 742,376 758,376" fill="none" stroke="#9F1239" stroke-width="1.6" stroke-linejoin="round" />
+<polyline points="40,156 82,156" fill="none" stroke="#2A1A1D" stroke-width="1.9" stroke-linejoin="round" />
+<text x="40" y="148" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="start" >clk</text>
+<polyline points="300,453 330,453" fill="none" stroke="#B45309" stroke-width="2" stroke-linejoin="round" />
+<text x="337" y="457" font-size="11.5" fill="#75605F" font-weight="400" text-anchor="start" >ripple clock (Q′ → next clk)</text>
+<polyline points="540,453 570,453" fill="none" stroke="#9F1239" stroke-width="2" stroke-linejoin="round" />
+<text x="577" y="457" font-size="11.5" fill="#75605F" font-weight="400" text-anchor="start" >toggle feedback (Q′ → D)</text>
+</svg>

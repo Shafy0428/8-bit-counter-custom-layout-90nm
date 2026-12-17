@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img"><title>dff1 schematic: NAND-based master-slave D flip-flop</title><desc>Master latch of four NAND gates transparent while clk is high, slave latch of four NAND gates transparent while clk is low, two inverters.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#75605F"/></marker></defs>
+<rect x="1" y="1" width="998" height="478" rx="16" fill="#FBF5EC" stroke="#E3D3C4" stroke-width="2"/>
+<text x="500.0" y="40" font-size="20" fill="#2A1A1D" font-weight="700" text-anchor="middle" >dff1 — falling-edge master–slave D flip-flop</text>
+<text x="500.0" y="63" font-size="13" fill="#75605F" font-weight="400" text-anchor="middle" >8 × NAND2 + 2 × inverter = 36 transistors</text>
+<rect x="190.00" y="92.00" width="372.00" height="262.00" rx="12" fill="#FFF4DF" stroke="#B45309" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="206" y="114" font-size="11.5" fill="#B45309" font-weight="700" text-anchor="start" >MASTER · open while clk = 1</text>
+<rect x="586.00" y="92.00" width="336.00" height="262.00" rx="12" fill="#FBE9EC" stroke="#9F1239" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="602" y="114" font-size="11.5" fill="#9F1239" font-weight="700" text-anchor="start" >SLAVE · open while clk = 0</text>
+<path d="M270,148 h26 a22,22 0 0 1 0,44 h-26 z" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.8"/>
+<circle cx="322.5" cy="170" r="4.5" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.6"/>
+<text x="291" y="174.5" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >N1</text>
+<path d="M270,268 h26 a22,22 0 0 1 0,44 h-26 z" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.8"/>
+<circle cx="322.5" cy="290" r="4.5" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.6"/>
+<text x="291" y="294.5" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >N2</text>
+<path d="M430,159 h26 a22,22 0 0 1 0,44 h-26 z" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.8"/>
+<circle cx="482.5" cy="181" r="4.5" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.6"/>
+<text x="451" y="185.5" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >N3</text>
+<path d="M430,257 h26 a22,22 0 0 1 0,44 h-26 z" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.8"/>
+<circle cx="482.5" cy="279" r="4.5" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.6"/>
+<text x="451" y="283.5" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >N4</text>
+<path d="M650,159 h26 a22,22 0 0 1 0,44 h-26 z" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.8"/>
+<circle cx="702.5" cy="181" r="4.5" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.6"/>
+<text x="671" y="185.5" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >N5</text>
+<path d="M650,257 h26 a22,22 0 0 1 0,44 h-26 z" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.8"/>
+<circle cx="702.5" cy="279" r="4.5" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.6"/>
+<text x="671" y="283.5" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >N6</text>
+<path d="M800,170 h26 a22,22 0 0 1 0,44 h-26 z" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.8"/>
+<circle cx="852.5" cy="192" r="4.5" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.6"/>
+<text x="821" y="196.5" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >N7</text>
+<path d="M800,246 h26 a22,22 0 0 1 0,44 h-26 z" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.8"/>
+<circle cx="852.5" cy="268" r="4.5" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.6"/>
+<text x="821" y="272.5" font-size="11.5" fill="#75605F" font-weight="600" text-anchor="middle" >N8</text>
+<polyline points="60,159 270,159" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<text x="60" y="151" font-size="14" fill="#2A1A1D" font-weight="700" text-anchor="start" >D</text>
+<circle cx="100" cy="159" r="3.2" fill="#2A1A1D" stroke="none" stroke-width="1.5"/>
+<path d="M130,286 L157,301 L130,316 z" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.8"/>
+<circle cx="161.5" cy="301" r="4.5" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.6"/>
+<polyline points="100,159 100,301 130,301" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="166,301 270,301" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="60,400 600,400" fill="none" stroke="#B45309" stroke-width="2" stroke-linejoin="round" />
+<text x="60" y="392" font-size="14" fill="#B45309" font-weight="700" text-anchor="start" >clk</text>
+<polyline points="232,400 232,181 270,181" fill="none" stroke="#B45309" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="232,279 270,279" fill="none" stroke="#B45309" stroke-width="1.8" stroke-linejoin="round" />
+<circle cx="232" cy="279" r="3.2" fill="#B45309" stroke="none" stroke-width="1.5"/>
+<circle cx="232" cy="400" r="3.2" fill="#B45309" stroke="none" stroke-width="1.5"/>
+<path d="M600,385 L627,400 L600,415 z" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.8"/>
+<circle cx="631.5" cy="400" r="4.5" fill="#FFFDF9" stroke="#2A1A1D" stroke-width="1.6"/>
+<polyline points="636,400 668,400 668,330 618,330 618,192 650,192" fill="none" stroke="#9F1239" stroke-width="2" stroke-linejoin="round" />
+<polyline points="618,268 650,268" fill="none" stroke="#9F1239" stroke-width="2" stroke-linejoin="round" />
+<circle cx="618" cy="268" r="3.2" fill="#9F1239" stroke="none" stroke-width="1.5"/>
+<text x="676" y="392" font-size="13" fill="#9F1239" font-weight="700" text-anchor="start" >clk′</text>
+<polyline points="327,170 430,170" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="327,290 430,290" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="487,181 512,181 512,212 408,246 408,268 430,268" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="487,279 500,279 500,248 408,214 408,192 430,192" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<circle cx="512" cy="181" r="3.2" fill="#2A1A1D" stroke="none" stroke-width="1.5"/>
+<circle cx="500" cy="279" r="3.2" fill="#2A1A1D" stroke="none" stroke-width="1.5"/>
+<polyline points="512,181 560,181 560,170 650,170" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="500,279 560,279 560,290 650,290" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="707,181 800,181" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="707,279 800,279" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="857,192 876,192 876,212 778,238 778,257 800,257" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="857,268 866,268 866,242 778,216 778,203 800,203" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<circle cx="876" cy="192" r="3.2" fill="#2A1A1D" stroke="none" stroke-width="1.5"/>
+<circle cx="866" cy="268" r="3.2" fill="#2A1A1D" stroke="none" stroke-width="1.5"/>
+<polyline points="876,192 946,192" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<polyline points="866,268 946,268" fill="none" stroke="#2A1A1D" stroke-width="1.8" stroke-linejoin="round" />
+<text x="952" y="197" font-size="14" fill="#2A1A1D" font-weight="700" text-anchor="start" >Q</text>
+<text x="952" y="273" font-size="14" fill="#9F1239" font-weight="700" text-anchor="start" >Q′</text>
+<text x="500.0" y="456" font-size="12.5" fill="#75605F" font-weight="400" text-anchor="middle" >Data enters the master while clk is high and appears at Q when clk falls.</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img"><title>Single-transistor layout template with dimensions</title><desc>Contact 0.12 by 0.12, metal 0.24 by 0.24, oxide 0.66 by 0.24, poly 0.10 by 0.60, implant 1.02 by 0.60, poly to metal 0.04 and oxide to implant 0.18, all in micrometres.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#75605F"/></marker></defs>
+<rect x="1" y="1" width="998" height="558" rx="16" fill="#FBF5EC" stroke="#E3D3C4" stroke-width="2"/>
+<text x="500.0" y="40" font-size="20" fill="#2A1A1D" font-weight="700" text-anchor="middle" >Device template — one transistor, W/L = 0.24 / 0.10 µm</text>
+<text x="500.0" y="63" font-size="13" fill="#75605F" font-weight="400" text-anchor="middle" >All dimensions in µm · used as is in both inverters, widened for the two-finger NAND2 devices</text>
+<rect x="130.00" y="130.00" width="510.00" height="300.00" rx="0" fill="#FEF6C8" stroke="#A16207" stroke-width="1.6" fill-opacity="0.8"/>
+<rect x="220.00" y="220.00" width="330.00" height="120.00" rx="0" fill="#86C79B" stroke="#2F7D4A" stroke-width="1.6" fill-opacity="1"/>
+<rect x="220.00" y="220.00" width="120.00" height="120.00" rx="0" fill="#60A5FA" stroke="#1D4ED8" stroke-width="1.6" fill-opacity="0.72"/>
+<rect x="250.00" y="250.00" width="60.00" height="60.00" rx="0" fill="#111827" stroke="#111827" stroke-width="1.6" fill-opacity="1"/>
+<rect x="430.00" y="220.00" width="120.00" height="120.00" rx="0" fill="#60A5FA" stroke="#1D4ED8" stroke-width="1.6" fill-opacity="0.72"/>
+<rect x="460.00" y="250.00" width="60.00" height="60.00" rx="0" fill="#111827" stroke="#111827" stroke-width="1.6" fill-opacity="1"/>
+<rect x="360.00" y="130.00" width="50.00" height="300.00" rx="0" fill="#DC2626" stroke="#991B1B" stroke-width="1.6" fill-opacity="0.85"/>
+<polyline points="360.0,111 360.0,121" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="410.0,111 410.0,121" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="360.0,116 410.0,116" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<text x="385.0" y="108" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="middle" >poly 0.10</text>
+<polyline points="107,130 117,130" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="107,430.0 117,430.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="112,130 112,430.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<text x="103" y="284.0" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="end" >0.60</text>
+<polyline points="220.0,445.0 220.0,455.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="340.0,445.0 340.0,455.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="220.0,450.0 340.0,450.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<text x="280.0" y="468.0" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="middle" >metal 0.24</text>
+<polyline points="430.0,445.0 430.0,455.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="550.0,445.0 550.0,455.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="430.0,450.0 550.0,450.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<text x="490.0" y="468.0" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="middle" >metal 0.24</text>
+<polyline points="220.0,479.0 220.0,489.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="550.0,479.0 550.0,489.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="220.0,484.0 550.0,484.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<text x="385.0" y="502.0" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="middle" >oxide 0.66</text>
+<polyline points="130,513.0 130,523.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="640.0,513.0 640.0,523.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="130,518.0 640.0,518.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<text x="385.0" y="536.0" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="middle" >implant 1.02</text>
+<polyline points="130,275.0 130,285.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="220.0,275.0 220.0,285.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="130,280.0 220.0,280.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<text x="175.0" y="272.0" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="middle" >0.18</text>
+<polyline points="550.0,275.0 550.0,285.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="640.0,275.0 640.0,285.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="550.0,280.0 640.0,280.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<text x="595.0" y="272.0" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="middle" >0.18</text>
+<polyline points="275.0,130 285.0,130" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="275.0,220.0 285.0,220.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<polyline points="280.0,130 280.0,220.0" fill="none" stroke="#2A1A1D" stroke-width="1.4" stroke-linejoin="round" />
+<text x="271.0" y="179.0" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="end" >0.18</text>
+<polyline points="220.0,340.0 220.0,444.0" fill="none" stroke="#8A7B75" stroke-width="1" stroke-linejoin="round" stroke-dasharray="2 3"/>
+<polyline points="340.0,340.0 340.0,444.0" fill="none" stroke="#8A7B75" stroke-width="1" stroke-linejoin="round" stroke-dasharray="2 3"/>
+<polyline points="430.0,340.0 430.0,444.0" fill="none" stroke="#8A7B75" stroke-width="1" stroke-linejoin="round" stroke-dasharray="2 3"/>
+<polyline points="550.0,340.0 550.0,444.0" fill="none" stroke="#8A7B75" stroke-width="1" stroke-linejoin="round" stroke-dasharray="2 3"/>
+<rect x="690.00" y="130.00" width="280.00" height="310.00" rx="10" fill="#FFFDF9" stroke="#E3D3C4" stroke-width="1.5" />
+<text x="706" y="158" font-size="13.5" fill="#2A1A1D" font-weight="700" text-anchor="start" >Size (W × H)</text>
+<rect x="706.00" y="174.00" width="17.00" height="17.00" rx="0" fill="#111827" stroke="#111827" stroke-width="1.3" />
+<text x="732" y="187.5" font-size="12.5" fill="#2A1A1D" font-weight="400" text-anchor="start" >Contact</text>
+<text x="954" y="187.5" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="end" >0.12 × 0.12</text>
+<rect x="706.00" y="202.00" width="17.00" height="17.00" rx="0" fill="#60A5FA" stroke="#1D4ED8" stroke-width="1.3" />
+<text x="732" y="215.5" font-size="12.5" fill="#2A1A1D" font-weight="400" text-anchor="start" >Metal 1 pad</text>
+<text x="954" y="215.5" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="end" >0.24 × 0.24</text>
+<rect x="706.00" y="230.00" width="17.00" height="17.00" rx="0" fill="#86C79B" stroke="#2F7D4A" stroke-width="1.3" />
+<text x="732" y="243.5" font-size="12.5" fill="#2A1A1D" font-weight="400" text-anchor="start" >Oxide (active)</text>
+<text x="954" y="243.5" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="end" >0.66 × 0.24</text>
+<rect x="706.00" y="258.00" width="17.00" height="17.00" rx="0" fill="#DC2626" stroke="#991B1B" stroke-width="1.3" />
+<text x="732" y="271.5" font-size="12.5" fill="#2A1A1D" font-weight="400" text-anchor="start" >Poly gate</text>
+<text x="954" y="271.5" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="end" >0.10 × 0.60</text>
+<rect x="706.00" y="286.00" width="17.00" height="17.00" rx="0" fill="#FEF6C8" stroke="#A16207" stroke-width="1.3" />
+<text x="732" y="299.5" font-size="12.5" fill="#2A1A1D" font-weight="400" text-anchor="start" >P+ / N+ implant</text>
+<text x="954" y="299.5" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="end" >1.02 × 0.60</text>
+<text x="706" y="342" font-size="13.5" fill="#2A1A1D" font-weight="700" text-anchor="start" >Spacing</text>
+<text x="706" y="368" font-size="12.5" fill="#2A1A1D" font-weight="400" text-anchor="start" >Poly to poly</text>
+<text x="954" y="368" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="end" >0.12</text>
+<text x="706" y="393" font-size="12.5" fill="#2A1A1D" font-weight="400" text-anchor="start" >Poly to metal</text>
+<text x="954" y="393" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="end" >0.04</text>
+<text x="706" y="418" font-size="12.5" fill="#2A1A1D" font-weight="400" text-anchor="start" >Oxide or metal to implant edge</text>
+<text x="954" y="418" font-size="12.5" fill="#2A1A1D" font-weight="700" text-anchor="end" >0.18</text>
+</svg>
